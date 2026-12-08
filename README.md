@@ -30,3 +30,16 @@ test set: common calls, edge cases and past failures, each with why it's there.
 ```sh
 uv run test_set.py
 ```
+
+## Graders and a calibrated judge
+
+`graders.py` grades what code can decide: the three headings, every section filled, under
+120 words. `judges.py` has one pass/fail judge per criterion code can't decide, each with its
+rubric. `labels/reviewers.json` holds 40 summaries the team's reviewers labelled per criterion
+(the labels, and the 16 archived summaries among them, are made up for this demo).
+`calibrate.py` runs the judges on them and prints agreement and Cohen's kappa beside the old
+1-to-10 judge's.
+
+```sh
+uv run calibrate.py
+```

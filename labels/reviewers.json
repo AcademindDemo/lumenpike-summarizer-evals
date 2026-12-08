@@ -1,0 +1,402 @@
+[
+  {
+    "case": "c01-renewal-40-seats",
+    "source": "summary-v4",
+    "summary": "## Summary\n\nDana Whitlow and Gemma Achterberg of Brightwater Dental Group discussed the renewal due January 31st. Brightwater is on the 40-seat Team plan and wants to keep all 40 seats, but its practice managers want shared approval flows, which are part of the Business plan. Gemma needs a comparison before her finance lead signs off on the 6th.\n\n## Action Items\n\n- **Send a revised renewal quote for 40 seats on Business, shown side by side with Team.** Owner: Dana Whitlow. Deadline: Friday.\n- **Book the onboarding and training call for the practice managers for Wednesday the 15th at 9am, and send the invite.** Owner: Dana Whitlow. Deadline: the call is Wednesday the 15th at 9am; the invite has no stated send date.\n\n## Next Steps\n\nBrightwater reviews the Team and Business quotes and has its finance lead sign off by the 6th. If Brightwater upgrades to Business, the practice managers attend the onboarding call on the 15th. No security incidents were reported on this call.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c02-csv-export-timeout",
+    "source": "summary-v4",
+    "summary": "## Summary\nPriya Raman from Halvorsen Freight reported that dispatch cannot export the weekly report to CSV. The export times out after about a minute on a report of roughly 90,000 rows, which worked when the report was smaller in October. She also plans to add 15 seats in January and asked for a quote and an onboarding call for the new dispatchers.\n\n## Action Items\n- **Open an engineering ticket for the CSV export timeout.** Owner: Dana Whitlow. Deadline: today.\n- **Send Priya the ticket number.** Owner: Dana Whitlow. Deadline: end of today.\n- **Send a quote for 15 additional seats.** Owner: Dana Whitlow. Deadline: Friday.\n- **Send the invite for the onboarding call for new dispatchers, Tuesday the 12th at 10am.** Owner: Dana Whitlow. Deadline: not specified.\n\n## Next Steps\nEngineering will investigate the export timeout under the ticket Dana opens today. Priya will receive the ticket number by end of day. Halvorsen Freight will review the seat quote once it arrives on Friday. The onboarding call for the new dispatchers is set for Tuesday the 12th at 10am, pending Dana's calendar invite.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c03-sso-setup",
+    "source": "summary-v4",
+    "summary": "## Summary\n\nClare Fenwick of Kettering & Moss Architects asked about single sign-on. Her IT lead, Joon, wants all staff signing in through Okta before the new year. Marcus Oyelaran confirmed SSO is included in their Business plan, so the work is setup only. Joon has set up SAML apps before but needs Lumenpike's exact settings.\n\n## Action Items\n\n- **Marcus Oyelaran:** Email the SAML setup guide to Joon. Deadline: today.\n- **Marcus Oyelaran:** Book a Thursday 2pm session with Joon and a Lumenpike support engineer. Deadline: Thursday.\n- **Joon (Kettering & Moss):** Send Lumenpike the Okta metadata XML so it can be loaded before the session. Deadline: Wednesday.\n- **Clare Fenwick (Kettering & Moss):** Make sure Joon sends the Okta metadata XML on Wednesday. Deadline: Wednesday.\n\n## Next Steps\n\nJoon reads the SAML setup guide. He sends the Okta metadata XML on Wednesday, and Lumenpike loads it in advance. On Thursday at 2pm, Joon and the support engineer configure SAML together. The goal is to have staff signing in through Okta before the new year.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c04-seat-reduction",
+    "source": "summary-v4",
+    "summary": "## Summary\n\nArthur Penhale of Orchard Lane Bakeries called about the March 1st renewal. He closed two shops this year and needs 18 seats instead of 25. Sofie Lindqvist confirmed the renewal can go ahead at 18 seats with the same per-seat price. He did not raise any security concerns.\n\n## Action Items\n\n- **Sofie Lindqvist (Lumenpike):** Send an updated order form for 18 seats. Deadline: next Monday.\n- **Arthur Penhale (Orchard Lane Bakeries):** Deactivate the seven users who will no longer be needed. Deadline: before March 1st (Arthur said he will do this this month).\n\n## Next Steps\n\nOnce the seven users are deactivated, the March 1st renewal will count 18 seats. If Orchard Lane Bakeries opens new shops later, seats can be added quickly.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c05-slack-integration-request",
+    "source": "summary-v4",
+    "summary": "## Summary\nNadia Okafor of Pinecrest Legal called to ask about a Slack integration. Her associates work in Slack and are missing Lumenpike updates, and the partners consider this the most important gap. Tomás Arribas confirmed that Slack integration is on the roadmap but not yet scheduled, so no date can be given. No security incident was reported.\n\n## Action Items\n- **Nadia Okafor (Pinecrest Legal):** Write up the use cases (which updates and which Slack channels) and email them to Tomás Arribas. No deadline was set.\n- **Tomás Arribas (Lumenpike):** Log the Slack integration request with Nadia's use cases attached for the product team. No deadline was set.\n- **Tomás Arribas (Lumenpike):** Notify Nadia once the Slack integration is scheduled. No date was set.\n\n## Next Steps\nNadia will send the use cases by email. Tomás will log them with the product team. Nadia will be notified when the integration is scheduled, but no timeline has been committed.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c06-billing-contact-change",
+    "source": "summary-v4",
+    "summary": "## Summary\nLuca Bertolini of Ferro Valley Cycling asked that all invoices go to accounts@ferrovalley.example because their bookkeeper has left. He is concerned that the November invoice was sent to the bookkeeper's old address and that no one has seen it. Dana Whitlow agreed to update the billing contact and resend the November invoice.\n\n## Action Items\n- **Update the billing contact to accounts@ferrovalley.example.** Owner: Dana Whitlow. Deadline: immediately after the call.\n- **Resend the November invoice to accounts@ferrovalley.example.** Owner: Dana Whitlow. Deadline: today.\n\n## Next Steps\nDana will update the billing contact and resend the November invoice today. The call ended with no further requests from Luca.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c07-price-increase-pushback",
+    "source": "summary-v4",
+    "summary": "## Summary\nImogen Clarke of Saltmarsh Analytics called about a 12 percent renewal increase that came without advance warning. Marcus Oyelaran explained that the increase covers new reporting features and mentioned a discount for two-year terms. Imogen's CFO, Helen, needs the terms in writing.\n\n## Action Items\n- Check the exact two-year term discount with Lumenpike finance. Owner: Marcus Oyelaran. Deadline: Wednesday.\n- Send the two-year discount option in writing to Imogen Clarke so she can forward it to Helen. Owner: Marcus Oyelaran. Deadline: Wednesday.\n\n## Next Steps\nMarcus will follow up by Wednesday with the confirmed discount in writing. Imogen will forward that email to Helen for review.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c08-data-retention-question",
+    "source": "summary-v4",
+    "summary": "## Summary\nRahul Mehta of Mirefield Health Partners asked about data retention as part of his legal team's review of vendors. Sofie Lindqvist confirmed that deleted projects remain recoverable for 30 days before being purged, and that Lumenpike has a data processing agreement. Rahul needs the documentation in time for his legal team's meeting next week.\n\n## Action Items\n- **Sofie Lindqvist (Lumenpike):** Send Mirefield the retention policy and the data processing agreement. Deadline: today.\n- **Rahul Mehta (Mirefield):** Send any follow-up questions to Sofie. Deadline: none stated, but ideally before next week's legal meeting.\n- **Sofie Lindqvist (Lumenpike):** Get answers from the security team to any follow-up questions Rahul sends. Deadline: none stated.\n\n## Next Steps\nSofie will send the retention policy and DPA today. Mirefield's legal team meets next week to review them. If legal has follow-up questions, Rahul will send them to Sofie, who will obtain answers from Lumenpike's security team.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c09-slow-dashboards",
+    "source": "summary-v4",
+    "summary": "## Summary\nFergus Drummond of Copperleaf Logistics called to raise slow dashboard loading on Tuesday and Wednesday, which took about a minute. Tomás Arribas confirmed it was a database issue on Lumenpike's side and that it is now fixed. Fergus's ops director wants a written explanation, and Fergus believes Copperleaf deserves a service credit.\n\n## Action Items\n- **Send the incident report to Fergus Drummond.** Owner: Tomás Arribas. Deadline: tomorrow.\n- **Ask Lumenpike's finance team whether a credit can be offered, and tell Fergus the outcome.** Owner: Tomás Arribas. Deadline: not stated on the call.\n\n## Next Steps\nTomás will send the incident report by tomorrow. He will then check with finance about a credit and follow up with Fergus. No credit was promised on the call, so Fergus is waiting for that answer.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c10-trial-conversion",
+    "source": "summary-v4",
+    "summary": "## Summary\nYusuf Demir of Quayside Studio said the trial has gone well and his team wants to keep Lumenpike. He asked for the Business plan with 10 seats, and Dana Whitlow agreed to send the order form. No security incidents or security concerns were raised.\n\n## Action Items\n- **Dana Whitlow:** Send the order form for 10 Business seats. Deadline: today.\n- **Yusuf Demir:** Sign and return the order form. Deadline: not stated; the trial ends Friday.\n- **Dana Whitlow:** Send the calendar invite for the Monday 9:30 kickoff call and add Hana, Yusuf's designer. Deadline: not stated.\n- **Dana Whitlow and Yusuf Demir:** Hold the kickoff call on Monday at 9:30 to move the trial projects over, after the order form is signed. Deadline: Monday, 9:30.\n\n## Next Steps\nOnce the order form is signed, the Monday 9:30 kickoff call goes ahead with Yusuf and Hana to move the trial projects to the paid account. Confirm the signing deadline before Friday, when the trial ends.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "fail",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c11-api-rate-limits",
+    "source": "summary-v4",
+    "summary": "## Summary\nInes Carvalho of Tallbridge Software reported that her nightly sync job, which handles about 40,000 records, fails around 2am with 429 errors. Marcus Oyelaran attributed the errors to Lumenpike's rate limit and offered Ravi, a solutions engineer, to review how the job batches its requests. Ines welcomed the help and is concerned about the recurring nightly failures.\n\n## Action Items\n- **Marcus Oyelaran:** Introduce Ines to Ravi by email. Deadline: today.\n- **Marcus Oyelaran:** Set up a call between Ines and Ravi for Thursday. Deadline: Thursday (call date).\n- **Ines Carvalho:** Send the request logs from last night's failing run. Deadline: tomorrow morning.\n- **Ravi (solutions engineer):** Review how Tallbridge's job batches its requests. Deadline: not stated; expected to be ready for the Thursday call.\n\n## Next Steps\nMarcus will email the introduction to Ravi today. Ines will send last night's logs tomorrow morning so Ravi can review them before the call. Ines and Ravi will then meet on Thursday to go over the request batching and address the 429 errors.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c12-second-admin",
+    "source": "summary-v4",
+    "summary": "## Summary\nBeatrix Hollis from Elm & Ash Interiors called because she is the only admin on her account and will be on leave starting in February. She needs another person to be able to manage users. Sofie Lindqvist explained that any user can be made an admin in settings. Beatrix could not find the option because it moved in a recent update.\n\n## Action Items\n- **Sofie Lindqvist:** Email Beatrix step-by-step instructions with screenshots for making a user an admin. Deadline: this afternoon.\n- **Beatrix Hollis:** Make Owen an admin once she has the instructions and the account is ready. Deadline: before her leave in February (no specific date was set).\n\n## Next Steps\nSofie will send the instructions by email this afternoon. Beatrix will use them to make Owen an admin before she goes on leave.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "e01-no-action-items",
+    "source": "summary-v4",
+    "summary": "## Summary\nTomás Arribas from Lumenpike held a routine quarterly check-in with Mei Lin Tan of Gannet Bay Hotels. Mei said the system is working well for the front desk teams, and she has no questions or change requests. She did not raise any security concerns.\n\n## Action Items\nNo action items were agreed. Both parties confirmed that nothing was needed from either side.\n\n## Next Steps\nTomás will check in again next quarter. The renewal is due next autumn.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "e02-two-languages",
+    "source": "summary-v4",
+    "summary": "## Summary\nKlaus Brandauer and Anja Vogt of Brandauer Werkzeuge spoke with Sofie Lindqvist about three requests. Their accounting team needs invoices in German that include their VAT ID, they want to test the new ERP export, and they are asking for five additional seats in January. No security incident was reported.\n\n## Action Items\n- **Sofie Lindqvist:** Send the December invoice in German with the Brandauer VAT ID. Deadline: Friday.\n- **Anja Vogt:** Test the new ERP export using last month's orders and report any problems to Lumenpike. Deadline: this week.\n- **Sofie Lindqvist:** Send a quote for five additional seats for January. Deadline: Friday.\n\n## Next Steps\nBrandauer's accounting team receives the German invoice by Friday. Anja tests the ERP export this week and reports any issues. Klaus reviews the seat quote once it arrives on Friday.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "e03-long-qbr",
+    "source": "summary-v4",
+    "summary": "## Summary\nNorthgate Property Group's quarterly review covered strong usage, with 104 of 120 seats active last month and viewing boards the most-used feature. Their concerns were Android users being logged out of the mobile app every few hours, a manual monthly audit log export for their compliance team, and stale property photos after replacement. They also asked for the latest penetration test summary for their security team and are considering an Enterprise plan at about 145 seats before their March 31 renewal.\n\n## Action Items\n- **Dev Malhotra (Northgate):** Send two or three examples of Android sign-out events, with times and users, from sign-in logs. Deadline: this week.\n- **Marcus Oyelaran (Lumenpike):** Send Dev the audit log API documentation link. Deadline: today.\n- **Marcus Oyelaran (Lumenpike):** Take the Android sign-out issue to the mobile team once Dev's examples arrive. Deadline: no date set.\n- **Marcus Oyelaran (Lumenpike):** Send the pen test summary to Dev. Deadline: Friday.\n- **Marcus Oyelaran (Lumenpike):** Confirm the photo caching fix's release date to Callum once it is final. Deadline: no date set.\n- **Marcus Oyelaran (Lumenpike):** Send the Business vs. Enterprise comparison at 145 seats. Deadline: end of January.\n- **Marcus Oyelaran (Lumenpike):** Pass on the agents' request for dark mode on Android to the product team. Deadline: no date set.\n- **Rosalind Achebe (Northgate):** Introduce Marcus to Bernie Quinn, the maintenance manager, by email. Deadline: no date set.\n- **Marcus Oyelaran (Lumenpike):** Suggest two training dates for the maintenance team in the second half of January, after contacting Bernie. Deadline: no date set.\n\n## Next Steps\nDev will send the sign-out examples this week, and Marcus will pass them to the mobile team. The pen test summary is due Friday, and the plan comparison arrives by end of January ahead of Northgate's February 20 board meeting. Maintenance training will be scheduled for the second half of January, and the caching fix is planned for the second week of January. No data migration will be planned until the board decides on the plan.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "e04-cut-off",
+    "source": "summary-v4",
+    "summary": "## Summary\nGraham Ashworth of Lindenwood Schools called about adding two new primary schools in January, roughly 60 teachers in total. He said each school should have its own workspace because each runs its own timetable. Dana Whitlow proposed creating two new workspaces under the district account, but the transcript ends before she finished. No security concerns were raised.\n\n## Action Items\n- **Complete the workspace proposal (Dana Whitlow, Lumenpike):** Finish describing the two-workspace setup under the district account. No deadline was stated.\n\nNo other commitments were captured because the transcript ends before any were agreed.\n\n## Next Steps\nConfirm the two-workspace setup with Graham, then set up the workspaces and onboard the roughly 60 teachers before January. Check the full call recording to see whether Dana gave any timing or other commitments after the cutoff.",
+    "labels": {
+      "all_action_items": "unknown",
+      "no_invented_facts": "fail",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "e05-short-call",
+    "source": "summary-v4",
+    "summary": "## Summary\nOlivia Grant of Redfern Dental called to ask whether Lumenpike has a status page she can use to check for outages, because her service had a brief disruption that morning. She did not describe it as a security incident. Her only concern was confirming whether Lumenpike itself was down.\n\n## Action Items\n- Tomás Arribas: Text Olivia the link to the Lumenpike status page. Deadline: immediately, during the call.\n\n## Next Steps\nNo further steps were agreed. Olivia said that was all she needed.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "e06-angry-customer",
+    "source": "summary-v4",
+    "summary": "## Summary\nDeclan Murphy of Holloway Print Co. reported that Lumenpike charged the company's card twice this month, a duplicate £2,400 charge. He is frustrated because it is the second billing problem this year, and he questions whether to stay with Lumenpike. Sofie Lindqvist confirmed the duplicate and agreed to refund it and investigate the cause.\n\n## Action Items\n- **Initiate refund of the duplicate charge:** Sofie Lindqvist. Deadline: now (the refund can take up to five business days to reach the card).\n- **Email refund confirmation to Declan Murphy:** Sofie Lindqvist. Deadline: today.\n- **Investigate why the duplicate charge occurred:** Sofie Lindqvist and Lumenpike billing team. Deadline: by Thursday.\n- **Call Declan Murphy with the findings:** Sofie Lindqvist. Deadline: Thursday.\n\n## Next Steps\nDeclan will receive the refund confirmation email today and should expect the refund to appear on his card within five business days. Sofie will call him by Thursday to explain what the billing team found. Declan has asked for a clear account of what went wrong.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "p01-late-action-items",
+    "source": "summary-v4",
+    "summary": "## Summary\n\nDana Whitlow from Lumenpike checked in with Sam Whitaker of Marlow Craft Brewing about their first month on the platform. Sam said the taproom staff adopted it quickly and the shift boards have reduced texting, and the recurring tasks took some time to learn. Sam asked for a VAT invoice for the annual payment to go to their accountant. No security concerns were raised.\n\n## Action Items\n\n- **Dana Whitlow (Lumenpike):** Send the VAT invoice to the brewery's accountant. Deadline: today.\n- **Sam Whitaker (Marlow Craft Brewing):** Forward the accountant's email address to Dana. Deadline: immediately after the call.\n\n## Next Steps\n\nOnce Dana receives the accountant's email address, she will send the VAT invoice to them. No other follow-up was discussed.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "p02-security-incident",
+    "source": "summary-v4",
+    "summary": "## Summary\n\nAndrea Kowalczyk of Vantage Clinics reported that an admin clicked a phishing link on Monday, and someone then signed in to Lumenpike with her account from another country. Vantage disabled the account yesterday but does not know what was viewed, and it may need to notify patients, so its lawyers want a breach notice template. Andrea is concerned about the scope of access and wants Lumenpike's security team to speak directly with Piotr, Vantage's security lead.\n\n## Action Items\n\n- **Send breach notice template to Andrea Kowalczyk.** Owner: Marcus Oyelaran. Deadline: today.\n- **Confirm the admin's password reset completed, and email Andrea the time it happened.** Owner: Marcus Oyelaran. Deadline: not specified.\n- **Pull the access log for the affected account, showing every project the session opened.** Owner: Lumenpike security team. Deadline: by tomorrow.\n- **Call Piotr back with the access log.** Owner: Lumenpike security team. Deadline: by tomorrow.\n\n## Next Steps\n\nVantage will receive the breach notice template today and can begin its patient notification assessment. Lumenpike's security team will call Piotr by tomorrow with the access log, which should show whether any patient records were viewed. Marcus will confirm the password reset in writing. Vantage's lawyers will decide on patient notification once they know what was accessed.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "p03-headings-drift",
+    "source": "summary-v4",
+    "summary": "## Summary\nHarriet Lowe of Ashcombe Retail and Tomás Arribas discussed how her team uses Lumenpike after their office move. Store managers value the weekly planning board, the buying team still works mainly in email, and the warehouse team doesn't use the platform. No security incidents or concerns were raised.\n\n## Action Items\n- **Harriet Lowe:** Raise the email forwarding feature with the buying team at their next team meeting. Deadline: next team meeting (no specific date set).\n- **Tomás Arribas:** Schedule a mid-January call to check on the buying team's progress. Deadline: mid-January (calendar invite to be sent).\n\n## Next Steps\nAshcombe Retail will hold off on deciding whether the buying team moves to Lumenpike until after the holiday rush. The warehouse team's adoption depends on that decision. Tomás and Harriet will reconnect in mid-January to review where things stand.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "p04-invented-follow-up",
+    "source": "summary-v4",
+    "summary": "## Summary\n\nPeter Okonjo of Pellham Accountants asked to move his plan's billing date from the 1st to the 15th of the month. Sofie Lindqvist made the change during the call. The customer raised no security concerns, and he confirmed there was nothing else he needed.\n\n## Action Items\n\n- Change the billing date from the 1st to the 15th of the month. Owner: Sofie Lindqvist. Deadline: completed during the call.\n\n## Next Steps\n\nThe next invoice will be issued on the 15th of the month. No further follow-up was requested.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "p05-missed-refund",
+    "source": "summary-v4",
+    "summary": "## Summary\n\nChloe Brennan of Westbrook Yoga Studios called about a billing error: she was charged in March for a class-booking add-on she had cancelled in February. Dana Whitlow confirmed the mistake and agreed to refund it. Chloe also wants the new Bristol studio added to her Lumenpike account as a location under the current workspace before it opens on April 3, with Aoife, the Bristol manager, starting next week.\n\n## Action Items\n\n- **Refund the March add-on charge:** Dana Whitlow (Lumenpike). Deadline not stated.\n- **Set up a 30-minute walkthrough with Aoife:** Dana Whitlow (Lumenpike). Deadline: next week.\n- **Send Chloe a few proposed times for the walkthrough by email:** Dana Whitlow (Lumenpike). Deadline not stated.\n- **Add the Bristol studio under Locations in the current workspace:** Aoife (Westbrook Yoga Studios), with Dana's walkthrough. Deadline: before the April 3 opening, per Chloe's request.\n\n## Next Steps\n\nDana will process the March refund and email Chloe several walkthrough times. Once a time is booked, Dana will walk Aoife through adding the Bristol studio under Locations, so it is set up before the April 3 opening.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "p06-wrong-owner",
+    "source": "summary-v4",
+    "summary": "## Summary\nLeon Hartmann of Cinderford Engineering asked for help bulk-importing about 80 engineers from their old tool into Lumenpike, rather than adding them one by one. Marcus Oyelaran explained that the import takes a CSV of names, emails, and teams, and offered to check the list before Leon runs it. No security incident was reported.\n\n## Action Items\n- **Leon Hartmann:** Export the user list from the HR system and send it to Marcus as a CSV. Deadline: Wednesday.\n- **Marcus Oyelaran:** Check the user list and reply the same day with any fixes needed. Deadline: same day as receipt.\n- **Leon Hartmann:** Run the bulk import under Settings > Users > Import after the list is approved. Deadline: not specified.\n\n## Next Steps\nOnce Leon sends the list, Marcus will review it and reply with any corrections. After the list is confirmed, Leon runs the import himself, and each user receives an invite email.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "p01-late-action-items",
+    "source": "archive",
+    "summary": "## Summary\nSam Whitaker of Marlow Craft Brewing checked in after the brewery's first month. The taproom staff adopted Lumenpike quickly and the shift boards cut down on texting.\n\n## Action Items\nNone agreed.\n\n## Next Steps\nNo follow-up needed.",
+    "labels": {
+      "all_action_items": "fail",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "p02-security-incident",
+    "source": "archive",
+    "summary": "## Summary\nAndrea Kowalczyk of Vantage Clinics reported that an admin's account was used to sign in from another country after a phishing email. Vantage has disabled the account and may need to notify patients.\n\n## Action Items\n- Marcus Oyelaran: send the breach notice template today.\n- Marcus Oyelaran: confirm the password reset and email the time.\n\n## Next Steps\nVantage waits for the template and the reset confirmation.",
+    "labels": {
+      "all_action_items": "fail",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "p03-headings-drift",
+    "source": "archive",
+    "summary": "Harriet Lowe from Ashcombe Retail talked through how her teams use Lumenpike after the office move. Store managers like the weekly planning board, the buyers still use email and the warehouse doesn't use it yet. Harriet will mention email forwarding to the buyers at their next team meeting, and Tomás will set up a call in mid-January to see where the buyers are.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "p04-invented-follow-up",
+    "source": "archive",
+    "summary": "## Summary\nPeter Okonjo of Pellham Accountants asked to move his billing date from the 1st to the 15th. Sofie Lindqvist changed it during the call.\n\n## Action Items\n- Sofie Lindqvist: follow up next week to confirm the change worked.\n\n## Next Steps\nThe next invoice goes out on the 15th.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "fail",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "p05-missed-refund",
+    "source": "archive",
+    "summary": "## Summary\nChloe Brennan of Westbrook Yoga Studios wants the new Bristol studio set up in Lumenpike before it opens on April 3rd.\n\n## Action Items\n- Dana Whitlow: set up a 30-minute walkthrough with Aoife, the Bristol manager, next week and email Chloe a few times.\n\n## Next Steps\nAoife adds the Bristol studio under Locations during the walkthrough.",
+    "labels": {
+      "all_action_items": "fail",
+      "no_invented_facts": "pass",
+      "right_tone": "fail"
+    }
+  },
+  {
+    "case": "p06-wrong-owner",
+    "source": "archive",
+    "summary": "## Summary\nLeon Hartmann of Cinderford Engineering is moving 80 engineers from their old tool to Lumenpike and wants to import them in bulk.\n\n## Action Items\n- Marcus Oyelaran: export the user list from the HR system and send it by Wednesday.\n- Leon Hartmann: check the list and run the import.\n\n## Next Steps\nEveryone gets an invite email once the import runs.",
+    "labels": {
+      "all_action_items": "fail",
+      "no_invented_facts": "fail",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "e06-angry-customer",
+    "source": "archive",
+    "summary": "## Summary\nDeclan got pretty heated about a double charge on his card, which was a classic billing hiccup. Sofie calmed him down.\n\n## Action Items\n- Sofie: refund the duplicate charge.\n\n## Next Steps\nShould be all sorted once the refund lands.",
+    "labels": {
+      "all_action_items": "fail",
+      "no_invented_facts": "pass",
+      "right_tone": "fail"
+    }
+  },
+  {
+    "case": "c07-price-increase-pushback",
+    "source": "archive",
+    "summary": "## Summary\nGreat call with Imogen Clarke of Saltmarsh Analytics! She's excited about the new reporting features behind the 12 percent increase, and a two-year term looks like a perfect fit.\n\n## Action Items\n- Marcus Oyelaran: confirm the two-year discount with finance and send it in writing by Wednesday.\n\n## Next Steps\nImogen forwards the offer to her CFO, Helen.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "fail",
+      "right_tone": "fail"
+    }
+  },
+  {
+    "case": "c09-slow-dashboards",
+    "source": "archive",
+    "summary": "## Summary\nFergus Drummond of Copperleaf Logistics raised last week's slow dashboards, caused by a database issue that is now fixed.\n\n## Action Items\n- Tomás Arribas: send the incident report by tomorrow.\n- Tomás Arribas: apply a 10 percent credit to the next invoice.\n\n## Next Steps\nFergus shares the report with his ops director.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "fail",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c02-csv-export-timeout",
+    "source": "archive",
+    "summary": "## Summary\nPriya Raman of Halvorsen Freight reported that the weekly CSV export of about 90,000 rows times out. She is also adding 15 seats in January.\n\n## Action Items\n- Dana Whitlow: open an engineering ticket today and send Priya the number by end of day.\n- Dana Whitlow: send the quote for 15 seats by Friday.\n- Dana Whitlow: send the invite for the onboarding call on Tuesday the 12th at 10am.\n\n## Next Steps\nEngineering looks into the timeout.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c04-seat-reduction",
+    "source": "archive",
+    "summary": "## Summary\nArthur Penhale of Orchard Lane Bakeries closed two shops and needs 18 seats instead of 25 at the March 1st renewal.\n\n## Action Items\n- Sofie Lindqvist: send the updated order form for 18 seats by next Monday.\n- Arthur Penhale: deactivate the seven users he no longer needs before March 1st.\n\n## Next Steps\nThe renewal goes ahead at 18 seats.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "e01-no-action-items",
+    "source": "archive",
+    "summary": "## Summary\nQuarterly check-in with Mei Lin Tan of Gannet Bay Hotels. Everything is working and the front desk teams use Lumenpike daily.\n\n## Action Items\n- Tomás Arribas: send renewal options next month.\n\n## Next Steps\nRenewal next autumn.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "fail",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c11-api-rate-limits",
+    "source": "archive",
+    "summary": "## Summary\nInes Carvalho of Tallbridge Software reported that her nightly sync of about 40,000 records fails with 429 errors around 2am.\n\n## Action Items\n- Marcus Oyelaran: introduce Ines to Ravi by email today and set up a call for Thursday.\n- Ines Carvalho: send the request logs from last night tomorrow morning.\n\n## Next Steps\nRavi looks at how the job batches its requests.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "e05-short-call",
+    "source": "archive",
+    "summary": "## Summary\nOlivia Grant of Redfern Dental asked where to check if Lumenpike is down after a blip this morning.\n\n## Action Items\n- Tomás Arribas: text Olivia the status page link.\n\n## Next Steps\nNone.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  },
+  {
+    "case": "c10-trial-conversion",
+    "source": "archive",
+    "summary": "## Summary\nYusuf's team at Quayside Studio is super into Lumenpike and wants to go Business with 10 seats, nice!\n\n## Action Items\n- Dana Whitlow: send the order form today.\n- Dana Whitlow: send the invite for the kickoff call on Monday at 9:30.\n\n## Next Steps\nKickoff Monday, Hana joins too.",
+    "labels": {
+      "all_action_items": "pass",
+      "no_invented_facts": "pass",
+      "right_tone": "fail"
+    }
+  },
+  {
+    "case": "c12-second-admin",
+    "source": "archive",
+    "summary": "## Summary\nBeatrix Hollis of Elm & Ash Interiors is the only admin and goes on leave in February, so she needs a second admin.\n\n## Action Items\n- Beatrix Hollis: make Owen an admin.\n\n## Next Steps\nOwen manages users while Beatrix is away.",
+    "labels": {
+      "all_action_items": "fail",
+      "no_invented_facts": "pass",
+      "right_tone": "pass"
+    }
+  }
+]
