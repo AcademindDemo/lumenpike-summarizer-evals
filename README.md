@@ -43,3 +43,16 @@ rubric. `labels/reviewers.json` holds 40 summaries the team's reviewers labelled
 ```sh
 uv run calibrate.py
 ```
+
+## A prompt change in CI
+
+`run_eval.py` runs the whole test set with the prompt and model in `config/production.json`
+and grades every summary on every criterion. `compare.py` compares that run with
+`results/release.json`, the last release's run, criterion by criterion, and fails if any
+criterion drops. `.github/workflows/eval.yml` does both on every pull request, with the key
+in the `ANTHROPIC_API_KEY` Actions secret.
+
+```sh
+uv run run_eval.py results/candidate.json
+uv run compare.py results/release.json results/candidate.json
+```

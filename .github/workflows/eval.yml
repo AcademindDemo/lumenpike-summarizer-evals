@@ -1,0 +1,23 @@
+name: Eval
+
+on: pull_request
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+      - name: Run the test set
+        run: uv run run_eval.py results/candidate.json
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Compare with the last release
+        run: uv run compare.py results/release.json results/candidate.json
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: eval
+          path: |
+            results/candidate.json
+            logs/calls.jsonl
