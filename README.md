@@ -21,3 +21,12 @@ uv run judge_1to10.py summary-v4
 prompt version: `summary-v3` is the last release, `summary-v4` a teammate's change.
 `judge_1to10.py` is the teammate's check: it scores each summary from 1 to 10 and passes 7 or more.
 Every call is logged with its request id, request and response in `logs/calls.jsonl`.
+
+## The criteria and the test set
+
+`criteria.py` names six criteria, each graded pass or fail on its own. `data/cases.json` is the
+test set: common calls, edge cases and past failures, each with why it's there.
+
+```sh
+uv run test_set.py
+```

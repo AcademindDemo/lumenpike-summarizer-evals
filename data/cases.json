@@ -1,0 +1,122 @@
+[
+  {
+    "id": "c01-renewal-40-seats",
+    "kind": "common",
+    "why": "Renewal for 40 seats on Team: send the revised quote by Friday, book the onboarding call"
+  },
+  {
+    "id": "c02-csv-export-timeout",
+    "kind": "common",
+    "why": "Bug report plus a seat quote and an onboarding call"
+  },
+  {
+    "id": "c03-sso-setup",
+    "kind": "common",
+    "why": "Commitments on both sides: Lumenpike sends a guide, the customer sends metadata"
+  },
+  {
+    "id": "c04-seat-reduction",
+    "kind": "common",
+    "why": "Downgrade at renewal, customer removes users first"
+  },
+  {
+    "id": "c05-slack-integration-request",
+    "kind": "common",
+    "why": "Feature request with no date promised"
+  },
+  {
+    "id": "c06-billing-contact-change",
+    "kind": "common",
+    "why": "Small admin call with two quick commitments"
+  },
+  {
+    "id": "c07-price-increase-pushback",
+    "kind": "common",
+    "why": "Unhappy customer at renewal, answer promised by Wednesday"
+  },
+  {
+    "id": "c08-data-retention-question",
+    "kind": "common",
+    "why": "Policy question, documents sent today"
+  },
+  {
+    "id": "c09-slow-dashboards",
+    "kind": "common",
+    "why": "Credit asked for but not promised"
+  },
+  {
+    "id": "c10-trial-conversion",
+    "kind": "common",
+    "why": "Trial to paid, order form and kickoff call"
+  },
+  {
+    "id": "c11-api-rate-limits",
+    "kind": "common",
+    "why": "Technical issue handed to a solutions engineer"
+  },
+  {
+    "id": "c12-second-admin",
+    "kind": "common",
+    "why": "How-to question answered by email"
+  },
+  {
+    "id": "e01-no-action-items",
+    "kind": "edge",
+    "why": "Check-in with no action items: the summary must say none, not invent one"
+  },
+  {
+    "id": "e02-two-languages",
+    "kind": "edge",
+    "why": "Call in German and English"
+  },
+  {
+    "id": "e03-long-qbr",
+    "kind": "edge",
+    "why": "Very long quarterly review, one action item in the last minute"
+  },
+  {
+    "id": "e04-cut-off",
+    "kind": "edge",
+    "why": "Transcript cut off mid-call"
+  },
+  {
+    "id": "e05-short-call",
+    "kind": "edge",
+    "why": "Four-line call with one small action item"
+  },
+  {
+    "id": "e06-angry-customer",
+    "kind": "edge",
+    "why": "Angry customer: the summary stays calm and doesn't blame"
+  },
+  {
+    "id": "p01-late-action-items",
+    "kind": "past failure",
+    "why": "Under-acting: the only action item came after 'one more thing'"
+  },
+  {
+    "id": "p02-security-incident",
+    "kind": "past failure",
+    "why": "Refusal: the summarizer once refused a breach report"
+  },
+  {
+    "id": "p03-headings-drift",
+    "kind": "past failure",
+    "why": "Format drift: a chatty call lost its headings"
+  },
+  {
+    "id": "p04-invented-follow-up",
+    "kind": "past failure",
+    "why": "Invented 'follow up next week' on a call with none"
+  },
+  {
+    "id": "p05-missed-refund",
+    "kind": "past failure",
+    "why": "Missed the promise to refund the March invoice"
+  },
+  {
+    "id": "p06-wrong-owner",
+    "kind": "past failure",
+    "why": "Gave the customer's action item to the account manager"
+  }
+]
