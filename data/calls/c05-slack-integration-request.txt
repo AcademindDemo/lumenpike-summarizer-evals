@@ -1,0 +1,8 @@
+Tomás Arribas (Lumenpike): Hi Nadia, I saw your note about Slack.
+Nadia Okafor (Pinecrest Legal): Right. Our associates live in Slack, and they keep missing updates in Lumenpike.
+Tomás: A Slack integration is on our list, but it isn't scheduled yet, so I can't give you a date.
+Nadia: That's disappointing. It's the one thing the partners ask about.
+Tomás: I understand. What would help our product team most is your use cases: which updates, which channels.
+Nadia: I can write those up and email them to you.
+Tomás: Please do. I'll log the request with your use cases attached, and I'll let you know as soon as it's scheduled.
+Nadia: Fine. Thanks for being straight with me.

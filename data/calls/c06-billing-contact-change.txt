@@ -1,0 +1,6 @@
+Dana Whitlow (Lumenpike): Hi Luca, what can I help with?
+Luca Bertolini (Ferro Valley Cycling): Our bookkeeper left, so invoices should go to accounts@ferrovalley.example from now on.
+Dana: I'll update the billing contact right after this call.
+Luca: Thanks. And the November invoice went to her old address, so nobody's seen it.
+Dana: I'll resend the November invoice to the new address today.
+Luca: Great. That's everything.

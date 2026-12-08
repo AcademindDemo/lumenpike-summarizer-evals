@@ -1,0 +1,10 @@
+Dana Whitlow (Lumenpike): Thanks for joining, Priya. How's the rollout going?
+Priya Raman (Halvorsen Freight): Mostly fine, but our dispatch team can't export the weekly report to CSV. It times out after about a minute.
+Dana: That shouldn't happen. How many rows is the report?
+Priya: Around 90,000. It worked in October when it was smaller.
+Dana: I'll open a ticket with engineering today and send you the ticket number by end of day.
+Priya: Thanks. Also, we're adding 15 seats in January. Can you send a quote?
+Dana: Yes, I'll send the quote for the 15 extra seats by Friday.
+Priya: Great. And can we book an onboarding call for the new dispatchers?
+Dana: Let's do Tuesday the 12th at 10am. I'll send the invite.
+Priya: Works for me.

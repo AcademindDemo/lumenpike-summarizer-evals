@@ -1,0 +1,10 @@
+Marcus Oyelaran (Lumenpike): Hi Clare, you mentioned SSO in your email.
+Clare Fenwick (Kettering & Moss Architects): Yes. Our IT lead, Joon, wants everyone signing in through Okta before the new year.
+Marcus: That's on your Business plan already, so it's only setup. Has Joon set up SAML apps before?
+Clare: He has, but he wants your exact settings.
+Marcus: I'll email Joon our SAML setup guide today. Once he's read it, the easiest thing is a short session with our support engineer.
+Clare: He's free Thursday afternoon.
+Marcus: Then I'll book a session for Thursday at 2pm with Joon and our support engineer.
+Clare: And what do you need from us?
+Marcus: Joon needs to send us your Okta metadata XML before Thursday so we can load it in advance.
+Clare: I'll make sure he sends it Wednesday.

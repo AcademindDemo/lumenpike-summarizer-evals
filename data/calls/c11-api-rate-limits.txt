@@ -1,0 +1,8 @@
+Marcus Oyelaran (Lumenpike): Hi Ines, you wrote that your sync job is failing.
+Ines Carvalho (Tallbridge Software): It gets 429 errors every night around 2am. We sync about 40,000 records.
+Marcus: That's our rate limit. Ravi, one of our solutions engineers, can look at how the job batches its requests.
+Ines: That would help.
+Marcus: I'll introduce you to Ravi by email today and set up a call with him for Thursday.
+Ines: Thursday is fine. What should we bring?
+Marcus: Send us the request logs from one failing night before the call.
+Ines: I'll send last night's logs tomorrow morning.

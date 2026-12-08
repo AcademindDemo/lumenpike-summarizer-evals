@@ -1,0 +1,8 @@
+Tomás Arribas (Lumenpike): Hi Fergus, I wanted to call about last week's slowness.
+Fergus Drummond (Copperleaf Logistics): Good, because it hurt. Our dashboards took a minute to load on Tuesday and Wednesday.
+Tomás: I'm sorry. It was a database issue on our side, and it's fixed now.
+Fergus: Will we get a write-up? Our ops director wants to know what happened.
+Tomás: Yes, I'll send you the incident report by tomorrow.
+Fergus: And honestly, I think we deserve a credit.
+Tomás: I understand. I can't promise one on this call, but I'll ask our finance team about a credit and tell you what they say.
+Fergus: Okay. Let me know.

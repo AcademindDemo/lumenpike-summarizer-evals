@@ -1,0 +1,7 @@
+Sofie Lindqvist (Lumenpike): Hi Beatrix, how can I help?
+Beatrix Hollis (Elm & Ash Interiors): I'm the only admin, and I'm going on leave in February. I need someone else to manage users.
+Sofie: You can make anyone an admin. It takes a minute in the settings.
+Beatrix: I couldn't find it.
+Sofie: It moved in the last update. I'll email you the steps with screenshots this afternoon.
+Beatrix: Thanks. I'll make Owen an admin once I have them.
+Sofie: Sounds good. Enjoy the leave.

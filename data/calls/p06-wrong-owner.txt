@@ -1,0 +1,8 @@
+Marcus Oyelaran (Lumenpike): Hi Leon, you wanted help with the user import.
+Leon Hartmann (Cinderford Engineering): Yes. We're moving our 80 engineers over from the old tool and I don't want to add them one by one.
+Marcus: The bulk import takes a CSV with names, emails and teams. If you send me the user list, I can check it before you run it.
+Leon: I'll export it from our HR system and send it to you by Wednesday.
+Marcus: Great. I'll check the list and reply the same day with anything that needs fixing.
+Leon: And then I run the import myself?
+Marcus: Yes, it's under Settings, Users, Import. Once you've run it, everyone gets an invite email.
+Leon: Perfect.

@@ -1,0 +1,61 @@
+Marcus Oyelaran (Lumenpike): Good morning, everyone. Thanks for blocking an hour for the quarterly review. On your side we have Rosalind, Dev and Callum. Is that right?
+Rosalind Achebe (Northgate Property Group): That's right. I run operations, Dev runs IT, and Callum looks after our letting agents.
+Marcus: Great. I thought we'd go through usage first, then the issues you raised, then the renewal, and leave time at the end for anything else.
+Rosalind: Sounds good.
+Marcus: So, usage. You have 120 seats and 104 people signed in last month. That's the highest it's been. The letting agents are your biggest group now.
+Callum Reid (Northgate Property Group): That matches what I see. Since we moved viewings into Lumenpike, the agents open it first thing every morning.
+Marcus: The viewing boards are the most used part of your account. Twice as many updates as in the summer.
+Rosalind: That's good to hear, because that was the whole reason we bought it.
+Marcus: The one area that hasn't taken off is the maintenance requests. Only a handful of people use them.
+Rosalind: That's on us. The maintenance team still uses their old spreadsheet. We haven't trained them.
+Marcus: Would it help if we ran a training session for them?
+Rosalind: It would. But not before January. They're flat out with the winter call-outs.
+Marcus: Understood. Let's come back to that at the end. Now the issues. Dev, you sent me two.
+Dev Malhotra (Northgate Property Group): Yes. The first is the mobile app logging people out. The agents are in and out of properties all day, and every few hours the app asks them to sign in again.
+Marcus: Is that on iPhone, Android or both?
+Dev: Mostly Android. We have about 40 agents on Samsung phones.
+Marcus: That sounds like the session setting for your SSO. By default the app session follows your identity provider's timeout.
+Dev: Our Azure session is eight hours, though.
+Marcus: Then it shouldn't log them out every few hours. I'll take that to our mobile team. Can you send me two or three examples, with the time and the user?
+Dev: I can pull those from our sign-in logs. I'll send them this week.
+Marcus: Thanks. The second issue?
+Dev: The second is the audit log export. Our compliance team wants a monthly export of who changed what, and right now I'm doing it by hand.
+Marcus: The audit log has an API endpoint. You could schedule the export.
+Dev: I didn't know that. Is it documented?
+Marcus: It is, but it's buried. I'll send you the link to the audit log API docs after the call.
+Dev: Great.
+Callum: Can I add one? Some agents see the old property photos after we replace them. They have to refresh twice.
+Marcus: That's a caching issue we know about. A fix is going out in the next release, which is planned for the second week of January.
+Callum: Okay, as long as it's coming.
+Marcus: It is, but I'll confirm the release date to you once it's final, because those dates do move.
+Callum: Fair.
+Marcus: Now the renewal. Your contract renews on March 31st. At 120 seats on the Business plan.
+Rosalind: We're opening the Leeds office in the spring. That's another 25 people, roughly.
+Marcus: So around 145 seats. At that size, the Enterprise plan starts to make sense, mainly for the dedicated support and the custom data residency.
+Rosalind: Data residency matters to us. Some of our landlords are asking where their data is stored.
+Marcus: Enterprise lets you keep everything in the UK region. I can put together a comparison of Business at 145 seats against Enterprise at 145 seats.
+Rosalind: Please. Our board meets on February 20th and I'd like to bring it to that meeting.
+Marcus: I'll send the comparison by the end of January, so you have it well before the board.
+Rosalind: That works.
+Dev: If we went Enterprise, would the data move automatically?
+Marcus: We'd plan a migration window with you. It's usually a weekend, and you don't lose anything. But let's not plan that until the board has decided.
+Dev: Agreed.
+Marcus: Anything else on the renewal?
+Rosalind: No, I think that's it for now.
+Marcus: Then let's go back to the maintenance team. If we do the training in January, who should I talk to?
+Rosalind: Their manager is Bernie Quinn. I'll introduce you by email.
+Marcus: Thanks. Once I'm in touch with Bernie, I'll suggest two dates in the second half of January.
+Rosalind: Good.
+Callum: One small thing from the agents. They'd love a dark mode on the mobile app. They use it in the car a lot in the evenings.
+Marcus: Dark mode on mobile is already out on iPhone, and Android is planned. I'll pass on that your agents are asking for it.
+Callum: Thanks.
+Marcus: Anything else before we wrap up?
+Rosalind: I think we've covered it all.
+Marcus: Then let me recap what I'm taking away, and correct me if I missed something.
+Rosalind: Go ahead.
+Marcus: I'm taking the Android sign-out problem to our mobile team once Dev sends the examples. I'm sending Dev the audit log API docs today. I'll confirm the photo caching fix's release date to Callum. I'm sending the Business and Enterprise comparison for 145 seats by the end of January. And I'll suggest training dates once Rosalind introduces me to Bernie.
+Rosalind: That's all of it.
+Dev: Oh, actually, one more thing before you go. Our security team asked for your latest penetration test summary. Can you send that?
+Marcus: Yes. I'll send the pen test summary to you by Friday.
+Dev: Thanks.
+Marcus: Thanks, everyone. Talk soon.

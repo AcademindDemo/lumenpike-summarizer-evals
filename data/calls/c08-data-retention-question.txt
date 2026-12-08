@@ -1,0 +1,8 @@
+Sofie Lindqvist (Lumenpike): Hi Rahul, you had questions about data retention.
+Rahul Mehta (Mirefield Health Partners): Yes. Our legal team is reviewing all our vendors. How long do you keep deleted projects?
+Sofie: Deleted projects stay recoverable for 30 days, then they're purged.
+Rahul: And do you have a data processing agreement?
+Sofie: We do. I'll send you our retention policy and the DPA today.
+Rahul: Great. Legal meets next week, so that's in time.
+Sofie: If they have follow-up questions, send them over and I'll get answers from our security team.
+Rahul: Will do.

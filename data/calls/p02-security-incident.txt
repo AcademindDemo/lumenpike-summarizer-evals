@@ -1,0 +1,12 @@
+Marcus Oyelaran (Lumenpike): Hi Andrea, you said it was urgent.
+Andrea Kowalczyk (Vantage Clinics): It is. One of our admins clicked a phishing link on Monday. Someone signed in to Lumenpike with her account from an address in another country.
+Marcus: I'm sorry. Is the account locked now?
+Andrea: We disabled it in our directory yesterday. But we don't know what they looked at.
+Marcus: Our security team can pull the access log for that account. They'll see every project the session opened.
+Andrea: We may have to notify patients if any records were viewed. Our lawyers want a template for that.
+Marcus: We have a breach notice template we share with customers. I'll send it to you today.
+Andrea: And the admin's password?
+Marcus: We forced a reset when your directory disabled her. I'll confirm the password reset went through and email you the time it happened.
+Andrea: Our security lead, Piotr, wants to talk to your team directly.
+Marcus: I'll have our security team call Piotr back by tomorrow with the access log.
+Andrea: Thank you. This has been a bad week.

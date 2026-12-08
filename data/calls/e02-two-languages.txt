@@ -1,0 +1,11 @@
+Sofie Lindqvist (Lumenpike): Hallo Herr Brandauer, shall we do this in English or German?
+Klaus Brandauer (Brandauer Werkzeuge): Gern auf Deutsch, aber my team lead Anja only speaks a little German, so let's mix.
+Sofie: Kein Problem. What's on your mind?
+Klaus: Unsere Buchhaltung braucht die Rechnungen auf Deutsch, mit unserer Umsatzsteuer-ID.
+Sofie: Das geht. Ich schicke Ihnen die Rechnung für Dezember auf Deutsch bis Freitag.
+Anja Vogt (Brandauer Werkzeuge): And on my side, the new export to our ERP system. Is it ready to test?
+Sofie: It is. You can turn it on under Settings, Integrations.
+Anja: Then I'll test it with last month's orders this week and tell you if anything breaks.
+Klaus: Und noch eine Frage: Können wir im Januar fünf Plätze mehr haben?
+Sofie: Natürlich. Ich schicke Ihnen dafür ein Angebot, auch bis Freitag.
+Klaus: Danke, Frau Lindqvist.
