@@ -56,3 +56,13 @@ in the `ANTHROPIC_API_KEY` Actions secret.
 uv run run_eval.py results/candidate.json
 uv run compare.py results/release.json results/candidate.json
 ```
+
+## Regressions read case by case
+
+`compare.py` names the cases where a dropped criterion went from pass to fail.
+`show_case.py` opens one: the transcript and both summaries with what each didn't pass.
+`summary-v5` is the prompt revised from those failures.
+
+```sh
+uv run show_case.py results/release.json results/candidate.json c06-billing-contact-change
+```
