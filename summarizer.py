@@ -15,7 +15,20 @@ def summarize_call(transcript, prompt=CONFIG["summary_prompt"]):
         "model": CONFIG["model"],
         "max_tokens": 4096,
         "system": Path(f"prompts/{prompt}.txt").read_text(),
-        "messages": [{"role": "user", "content": transcript}],
+        "messages": [
+            {
+                "role": "user",
+                "content": [
+                    {
+                        "type": "document",
+                        "source": {"type": "text", "media_type": "text/plain", "data": transcript},
+                        "title": "Call transcript",
+                        "citations": {"enabled": True},
+                    },
+                    {"type": "text", "text": "Summarize this call."},
+                ],
+            }
+        ],
     }
     response = client.messages.create(**request)
     log_call(prompt, request, response)

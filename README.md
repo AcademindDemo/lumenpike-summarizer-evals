@@ -66,3 +66,11 @@ uv run compare.py results/release.json results/candidate.json
 ```sh
 uv run show_case.py results/release.json results/candidate.json c06-billing-contact-change
 ```
+
+## An incomplete summary traced to the parser
+
+The summarizer sends the transcript as a document with citations on, so account managers can
+see where each line comes from. The reply then arrives as many text blocks, after a thinking
+block. `reply_text` in `claude.py` joins every text block. It used to keep only the first, which
+cut summaries off mid-sentence. `logs/calls.jsonl` showed the model had returned the whole
+summary. The call behind that complaint is now case `p07-empty-summary` in the test set.

@@ -118,5 +118,10 @@
     "id": "p06-wrong-owner",
     "kind": "past failure",
     "why": "Gave the customer's action item to the account manager"
+  },
+  {
+    "id": "p07-empty-summary",
+    "kind": "past failure",
+    "why": "With citations on, the reply came in many text blocks and the parser kept only the first"
   }
 ]

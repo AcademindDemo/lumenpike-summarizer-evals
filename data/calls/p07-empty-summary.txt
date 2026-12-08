@@ -1,0 +1,10 @@
+Sofie Lindqvist (Lumenpike): Hi Tobias, thanks for calling. What's going on?
+Tobias Wren (Harbourline Ferries): Two things. Our booking team grew, so we need 12 more seats from next month.
+Sofie: Happy to add them. I'll send you a quote for the 12 seats by Thursday.
+Tobias: Thanks. And the second thing: the timetable board stopped syncing with our ticketing system on Saturday.
+Sofie: That's not good. I'll open a ticket with our integrations team today and send you the number.
+Tobias: Our IT contact for that is Maren. Can someone talk to her directly?
+Sofie: Yes. I'll set up a call between Maren and our integrations engineer for Monday.
+Tobias: Great. On our side, Maren will send you the error from the sync log before then.
+Sofie: Perfect. Anything else?
+Tobias: No, that's it.
