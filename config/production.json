@@ -1,4 +1,4 @@
 {
-  "summary_prompt": "summary-v3",
+  "summary_prompt": "summary-v4",
   "model": "claude-haiku-5-5"
 }
